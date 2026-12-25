@@ -10,7 +10,7 @@ A simple fake terminal project made for my port series
 1. Go to the [Live Demo](https://mfbaohcmon.github.io/TerminPort-Port2/) (recommended)
 2. Download the [Repository](https://github.com/MFBAOHCMON/TerminPort-Port2) and run the index.html file by double clicking it
 
-
+<img width="288" height="244" alt="Screenshot 2026-12-24 210936" src="https://github.com/user-attachments/assets/816dde46-3d4d-4691-9cd3-c7a4b06fecc1" />
 
 ## What is the port series?
 
